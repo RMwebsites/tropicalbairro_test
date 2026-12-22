@@ -4,6 +4,9 @@
 - Type: Righteous (70s/80s surf-shop lettering, close to the sign) + Archivo. The hero line is verbatim from the bio.
 - Split hours (closed 14–15) are handled by the live status.
 
+## v2 (22 Dec 2026)
+The name runs across the page on one line and the rail is as wide as the screen, with all six kinds of clothes visible. "Quando uma peça sai, não volta" is now a full mustard band with a photo, instead of three small stats. Signature motion: the clothes are pushed along the rail into place, once.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
